@@ -1,0 +1,12 @@
+{
+  "name": "lxagents-security",
+  "displayName": "LXAgents Security",
+  "version": "2.0.5",
+  "description": "Security best practices for Python, JavaScript/TypeScript and Go: secure-by-default coding guidance and security review workflow, routed to per-framework reference guides.",
+  "author": {
+    "name": "LXAgents"
+  },
+  "repository": "https://github.com/LXAgents-Skills/security",
+  "license": "MIT",
+  "keywords": ["security", "secure-coding", "security-review", "python", "javascript", "typescript", "go", "skills"]
+}

@@ -32,3 +32,12 @@ Branches stack: task 1 from `master`, task k from task k-1.
 
 - Added this record, [[history-index]], and [[open-work]] with the in-flight item.
 - Nothing else is converted or deleted yet: the old `.agents/index/`, `.agents/memory/`, `.agents/rules/` and `.agents/wiki/` stay until task 3.
+
+### Task 2 — refactor/skill-repo
+
+- Removed the Rust server and its build: `src/`, `build.rs`, `Cargo.toml`, `Cargo.lock`, `rust-toolchain.toml`, `tests/`, `Dockerfile`, `.dockerignore`.
+- Moved `content/` to `skills/security-best-practices/` (`SKILL.md`, `references/`, `LICENSE.txt`) as one skill. The ten reference guides are unchanged.
+- Deleted `content/automation.md`. Its per-guide trigger conditions are now the Reference Routing table in `skills/security-best-practices/SKILL.md`, and its general triggers are in that skill's `description`. The frontmatter keeps only `name` and `description`; the upstream `version` and `author` keys were dropped, and `LICENSE.txt` keeps the upstream attribution.
+- Added `.claude-plugin/plugin.json` (version `2.0.5`, carried over from `Cargo.toml`), `.claude-plugin/marketplace.json`, and `scripts/validate.sh`.
+- `.gitignore` drops `target/`, `coverage/` and `mcps/`; keeps `/.agents/plans/`.
+- Verification: `./scripts/validate.sh` prints `OK: 1 skill(s) valid`; `claude plugin validate .` passes with an icon warning and a README install-line advice (README is rewritten in task 3).

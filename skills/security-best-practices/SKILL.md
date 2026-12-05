@@ -1,8 +1,6 @@
 ---
 name: security-best-practices
-description: Perform language and framework specific security best-practice reviews and suggest improvements. Trigger only when the user explicitly requests security best practices guidance, a security review/report, or secure-by-default coding help. Trigger only for supported languages (python, javascript/typescript, go). Do not trigger for general code review, debugging, or non-security tasks.
-version: 1.0.0
-author: openai
+description: Language- and framework-specific security best practices, secure-by-default coding guidance, and security review and vulnerability report workflow for Python (Django, FastAPI, Flask), JavaScript and TypeScript (Express, Next.js, React, Vue, jQuery, vanilla browser frontends) and Go (standard library, net/http backends). Use this skill whenever the user asks for security best practices, a security review, audit or report, help hardening or fixing vulnerabilities, or secure-by-default code in one of those languages or frameworks, even if they only say "make this secure" or "check this for security issues"; it routes to the right reference guide for each language and framework in scope. Do not use it for general code review, debugging, or non-security tasks, or for languages it does not cover.
 ---
 
 # Security Best Practices
@@ -38,6 +36,23 @@ From there it can operate in a few ways.
 - If the language/framework is unclear, inspect the repo to determine it and list your evidence.
 - If matching guidance exists in `references/`, load only the relevant files and follow their instructions.
 - If no matching guidance exists, consider if you know any well known security best practices for the chosen language and or frameworks, but if asked to generate a report, let the user know that concrete guidance is not available (you can still generate the report or detect for sure critical vulnerabilities)
+
+## Reference Routing
+
+Match the code in scope against each row and read every reference whose condition is true. Several can be true at once: a Next.js app with a React frontend needs both guides. Read the general guide for a language before its framework guide; they are written to be read in that order. Read a guide when the work reaches it, not all of them up front.
+
+| The code in scope is... | Read |
+|---|---|
+| Go: a backend, a service, or anything on `net/http` | [references/golang-general-backend-security.md](references/golang-general-backend-security.md) |
+| An Express server on Node.js | [references/javascript-express-web-server-security.md](references/javascript-express-web-server-security.md) |
+| A Next.js application: server components, route handlers, middleware, or server actions | [references/javascript-typescript-nextjs-web-server-security.md](references/javascript-typescript-nextjs-web-server-security.md) |
+| Browser code, with or without a framework (read it before any frontend framework guide) | [references/javascript-general-web-frontend-security.md](references/javascript-general-web-frontend-security.md) |
+| A frontend that uses jQuery | [references/javascript-jquery-web-frontend-security.md](references/javascript-jquery-web-frontend-security.md) |
+| A frontend that uses React, including the client side of a Next.js application | [references/javascript-typescript-react-web-frontend-security.md](references/javascript-typescript-react-web-frontend-security.md) |
+| A frontend that uses Vue | [references/javascript-typescript-vue-web-frontend-security.md](references/javascript-typescript-vue-web-frontend-security.md) |
+| A Django application | [references/python-django-web-server-security.md](references/python-django-web-server-security.md) |
+| A FastAPI application | [references/python-fastapi-web-server-security.md](references/python-fastapi-web-server-security.md) |
+| A Flask application | [references/python-flask-web-server-security.md](references/python-flask-web-server-security.md) |
 
 # Overrides
 
