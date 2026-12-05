@@ -1,0 +1,13 @@
+{
+  "name": "lxagents-security",
+  "owner": {
+    "name": "LXAgents"
+  },
+  "plugins": [
+    {
+      "name": "lxagents-security",
+      "source": "./",
+      "description": "Security best practices for Python, JavaScript/TypeScript and Go: secure-by-default coding guidance and security review workflow, routed to per-framework reference guides."
+    }
+  ]
+}
