@@ -8,6 +8,4 @@ updated: 2026-12-04
 
 # Open Work
 
-## In Progress
-
-- [ ] Convert the repository to a skill plugin and release 2.0.6: tasks 1 to 3 of 4 done, evidence: [[2026-12-04-skill-repo-conversion]]
+No open work is recorded. The skill plugin conversion is complete: [[2026-12-04-skill-repo-conversion]].
