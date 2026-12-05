@@ -41,3 +41,14 @@ Branches stack: task 1 from `master`, task k from task k-1.
 - Added `.claude-plugin/plugin.json` (version `2.0.5`, carried over from `Cargo.toml`), `.claude-plugin/marketplace.json`, and `scripts/validate.sh`.
 - `.gitignore` drops `target/`, `coverage/` and `mcps/`; keeps `/.agents/plans/`.
 - Verification: `./scripts/validate.sh` prints `OK: 1 skill(s) valid`; `claude plugin validate .` passes with an icon warning and a README install-line advice (README is rewritten in task 3).
+
+### Task 3 — docs/agents-memory
+
+- Rewrote `AGENTS.md` to the agents-memory entry format: frontmatter, summary, map, links, Working Rules. The shared-connector bootstrap, trigger table, routing protocol and discovery-protocol block are removed.
+- Deleted `.agents/index/` (six indexes), `.agents/memory/`, `.agents/rules/`, `.agents/wiki/`.
+- Rules kept where still true: `repository.md` and `tool-authoring.md` became [[plugin-layout]], [[security-skill]], [[add-reference-guide]] and [[validate-plugin]]; `secrets.md` became [[secrets-policy]]. Dropped as server-only: the CLI/server parity rule, the stdout ban, cargo/clippy/unsafe rules, tool-ID derivation and `NAME_OVERRIDES`, the no-argument surface, and the Rust credential-handler contract. `repository-map.md` became the `AGENTS.md` map plus [[plugin-layout]].
+- Ten task records became history entries dated from their first commit, listed in [[history-index]].
+- Decisions renumbered: [[0001-convention-branches-over-harness-branches]] (accepted), [[0002-express-for-http-transport]], [[0003-http-bearer-token]], [[0004-axum-for-http-transport]] (superseded), and new [[0005-skill-plugin-replaces-server]].
+- `repository-state.md` became [[project-status]]; added [[known-issues]], [[cut-release]] and [[maintain-agent-docs]].
+- `README.md`, `wiki/information/overview.md`, `wiki/information/architecture.md` and `wiki/environments/setup.md` rewritten for a skill repository; `wiki/environments/docker.md` and `wiki/environments/env.md` deleted. Released changelogs are unchanged.
+- Verification: `./scripts/validate.sh` and `claude plugin validate .` pass; the only warning is [[known-issues#^no-plugin-icon]].
