@@ -9,7 +9,7 @@ updated: 2026-12-04
 # Project Status
 
 > [!abstract] Snapshot
-> The repository is the `lxagents-security` Claude Code plugin and marketplace, shipping one skill, `security-best-practices`, with ten reference guides. The Rust Skill MCP server is gone. The conversion is still in flight; see [[open-work]].
+> The repository is the `lxagents-security` Claude Code plugin and marketplace, shipping one skill, `security-best-practices`, with ten reference guides. The Rust Skill MCP server is gone. Version 2.0.6 is the first plugin release.
 
 ## Implemented Capabilities
 
@@ -26,7 +26,7 @@ updated: 2026-12-04
 
 ## Versions and Environment
 
-- Plugin version `2.0.5`, in `.claude-plugin/plugin.json`.
+- Plugin version `2.0.6`, in `.claude-plugin/plugin.json`; release notes in `wiki/logs/2/0/6/CHANGELOG.md`.
 - No runtime, no build, no environment variables.
 
 ## Last Change

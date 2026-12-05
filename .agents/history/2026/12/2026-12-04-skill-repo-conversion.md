@@ -19,10 +19,10 @@ Replaces the Rust Skill MCP server with a Claude Code plugin, `lxagents-security
 
 | # | Task | Branch | PR |
 |---|------|--------|----|
-| 1 | Record the plan and the minimal memory skeleton | `plan/skill-repo` | |
-| 2 | Remove the Rust server, Docker and tests; move `content/` into `skills/`; add `.claude-plugin/` and `scripts/validate.sh` | `refactor/skill-repo` | |
-| 3 | Convert `AGENTS.md` and `.agents/` to the memory layout; rewrite `README.md` and `wiki/` for a skill repository | `docs/agents-memory` | |
-| 4 | Release 2.0.6 | `release/2.0.6` | |
+| 1 | Record the plan and the minimal memory skeleton | `plan/skill-repo` | #29 |
+| 2 | Remove the Rust server, Docker and tests; move `content/` into `skills/`; add `.claude-plugin/` and `scripts/validate.sh` | `refactor/skill-repo` | #30 |
+| 3 | Convert `AGENTS.md` and `.agents/` to the memory layout; rewrite `README.md` and `wiki/` for a skill repository | `docs/agents-memory` | #31 |
+| 4 | Release 2.0.6 | `release/2.0.6` | #32 |
 
 Branches stack: task 1 from `master`, task k from task k-1.
 
@@ -52,3 +52,9 @@ Branches stack: task 1 from `master`, task k from task k-1.
 - `repository-state.md` became [[project-status]]; added [[known-issues]], [[cut-release]] and [[maintain-agent-docs]].
 - `README.md`, `wiki/information/overview.md`, `wiki/information/architecture.md` and `wiki/environments/setup.md` rewritten for a skill repository; `wiki/environments/docker.md` and `wiki/environments/env.md` deleted. Released changelogs are unchanged.
 - Verification: `./scripts/validate.sh` and `claude plugin validate .` pass; the only warning is [[known-issues#^no-plugin-icon]].
+
+### Task 4 — release/2.0.6
+
+- `.claude-plugin/plugin.json` version `2.0.5` to `2.0.6`, a patch bump as planned; `wiki/logs/2/0/6/CHANGELOG.md` added. No git tag.
+- Filled the PR column, removed the in-flight item from [[open-work]], and updated [[project-status]].
+- Verification: `./scripts/validate.sh` prints `OK: 1 skill(s) valid`; `claude plugin validate .` passes with the icon warning only.
