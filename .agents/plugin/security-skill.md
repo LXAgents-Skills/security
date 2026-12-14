@@ -6,7 +6,7 @@ tags:
   - area/skill
 related:
   - "[[plugin-layout]]"
-  - "[[add-reference-guide]]"
+  - "[Add or Replace a Reference Guide](../skills/add-reference-guide/SKILL.md)"
 source-paths:
   - skills/security-best-practices/
 updated: 2026-12-04
@@ -35,4 +35,4 @@ updated: 2026-12-04
 
 ## Related
 
-- [[add-reference-guide]]: procedure for adding or replacing a guide
+- [Add or Replace a Reference Guide](../skills/add-reference-guide/SKILL.md): procedure for adding or replacing a guide

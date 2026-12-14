@@ -33,7 +33,7 @@ This repository is `LXAgents-Skills/security`. Its product is the `security-best
 
 - The reference guides are an upstream copy; change routing and packaging here, not their guidance. See [Security Best Practices Skill](.agents/plugin/security-skill.md).
 - No server, build tool, or build output may be reintroduced. See [Plugin Layout](.agents/plugin/plugin-layout.md).
-- Change the version only with the owner's approval. See [Cut a Release](.agents/skills/release/cut-release.md).
+- Change the version only with the owner's approval. See [Cut a Release](.agents/skills/cut-release/SKILL.md).
 
 ## Documentation
 
@@ -43,10 +43,10 @@ This repository is `LXAgents-Skills/security`. Its product is the `security-best
 
 ## Skills
 
-- [Validate the Plugin](.agents/skills/plugin/validate-plugin.md): before committing any change to manifests, skills, or agent docs
-- [Add or Replace a Reference Guide](.agents/skills/plugin/add-reference-guide.md): when a guide is added, replaced, or removed
-- [Cut a Release](.agents/skills/release/cut-release.md): when the owner approves a version
-- [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md): how this repository's agent docs are organized and kept current
+- [Validate the Plugin](.agents/skills/validate-plugin/SKILL.md): before committing any change to manifests, skills, or agent docs
+- [Add or Replace a Reference Guide](.agents/skills/add-reference-guide/SKILL.md): when a guide is added, replaced, or removed
+- [Cut a Release](.agents/skills/cut-release/SKILL.md): when the owner approves a version
+- [Maintain Agent Docs](.agents/skills/maintain-agent-docs/SKILL.md): how this repository's agent docs are organized and kept current
 
 ## State and History
 
@@ -59,6 +59,6 @@ This repository is `LXAgents-Skills/security`. Its product is the `security-best
 ## Working Rules
 
 - Before starting a task, read Project Status and Open Work.
-- After changing the repository, update the affected `.agents/` files and add a history entry, as described in [Maintain Agent Docs](.agents/skills/agent-docs/maintain-agent-docs.md).
+- After changing the repository, update the affected `.agents/` files and add a history entry, as described in [Maintain Agent Docs](.agents/skills/maintain-agent-docs/SKILL.md).
 - Never write the content of MCP servers, plugins, or external skills into this repository. This repository's own skill is the only exception, because it is the product.
 - Never write a link or identifier for an assistant or tool session into a file, commit, branch name, tag, or pull request.

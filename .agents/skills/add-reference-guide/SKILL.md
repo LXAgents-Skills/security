@@ -1,13 +1,9 @@
 ---
-name: Add or Replace a Reference Guide
+name: add-reference-guide
 description: Procedure for adding, replacing, or removing a language or framework guide in the security-best-practices skill. Use it whenever a file under skills/security-best-practices/references/ changes.
-tags:
-  - agents/skill
-  - area/skill
-related:
-  - "[[security-skill]]"
-  - "[[validate-plugin]]"
-updated: 2026-12-04
+metadata:
+  tags: agents/skill area/skill
+  updated: "2026-12-04"
 ---
 
 # Add or Replace a Reference Guide
@@ -24,7 +20,7 @@ Keeps the reference guides, the routing table, and the skill description in step
 2. Add, change, or remove its row in the Reference Routing table in `skills/security-best-practices/SKILL.md`. The row states the condition on the code in scope and links `references/{file}.md`.
 3. If the guide adds or removes a language or framework, update the `description` in `skills/security-best-practices/SKILL.md` so it names it, and keep it under 1024 characters with no angle brackets.
 4. Update the skill tree in `README.md` and `wiki/information/overview.md` if they list the guide.
-5. Run [[validate-plugin]].
+5. Run [Validate the Plugin](../validate-plugin/SKILL.md).
 
 ## Verification
 
