@@ -43,7 +43,7 @@ if [ -d .agents ]; then
   for f in AGENTS.md $(find .agents -name '*.md' | sort); do
     [ "$(head -n1 "$f")" = "---" ] || problem "$f: frontmatter must start on line 1"
   done
-  dups=$(find .agents -name '*.md' -exec basename {} \; | sort | uniq -d)
+  dups=$(find .agents -name '*.md' ! -name SKILL.md -exec basename {} \; | sort | uniq -d)
   [ -z "$dups" ] || problem "duplicate file names under .agents/: $dups"
 fi
 

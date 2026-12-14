@@ -46,10 +46,10 @@ Branches stack: task 1 from `master`, task k from task k-1.
 
 - Rewrote `AGENTS.md` to the agents-memory entry format: frontmatter, summary, map, links, Working Rules. The shared-connector bootstrap, trigger table, routing protocol and discovery-protocol block are removed.
 - Deleted `.agents/index/` (six indexes), `.agents/memory/`, `.agents/rules/`, `.agents/wiki/`.
-- Rules kept where still true: `repository.md` and `tool-authoring.md` became [[plugin-layout]], [[security-skill]], [[add-reference-guide]] and [[validate-plugin]]; `secrets.md` became [[secrets-policy]]. Dropped as server-only: the CLI/server parity rule, the stdout ban, cargo/clippy/unsafe rules, tool-ID derivation and `NAME_OVERRIDES`, the no-argument surface, and the Rust credential-handler contract. `repository-map.md` became the `AGENTS.md` map plus [[plugin-layout]].
+- Rules kept where still true: `repository.md` and `tool-authoring.md` became [[plugin-layout]], [[security-skill]], [Add or Replace a Reference Guide](../../../skills/add-reference-guide/SKILL.md) and [Validate the Plugin](../../../skills/validate-plugin/SKILL.md); `secrets.md` became [[secrets-policy]]. Dropped as server-only: the CLI/server parity rule, the stdout ban, cargo/clippy/unsafe rules, tool-ID derivation and `NAME_OVERRIDES`, the no-argument surface, and the Rust credential-handler contract. `repository-map.md` became the `AGENTS.md` map plus [[plugin-layout]].
 - Ten task records became history entries dated from their first commit, listed in [[history-index]].
 - Decisions renumbered: [[0001-convention-branches-over-harness-branches]] (accepted), [[0002-express-for-http-transport]], [[0003-http-bearer-token]], [[0004-axum-for-http-transport]] (superseded), and new [[0005-skill-plugin-replaces-server]].
-- `repository-state.md` became [[project-status]]; added [[known-issues]], [[cut-release]] and [[maintain-agent-docs]].
+- `repository-state.md` became [[project-status]]; added [[known-issues]], [Cut a Release](../../../skills/cut-release/SKILL.md) and [Maintain Agent Docs](../../../skills/maintain-agent-docs/SKILL.md).
 - `README.md`, `wiki/information/overview.md`, `wiki/information/architecture.md` and `wiki/environments/setup.md` rewritten for a skill repository; `wiki/environments/docker.md` and `wiki/environments/env.md` deleted. Released changelogs are unchanged.
 - Verification: `./scripts/validate.sh` and `claude plugin validate .` pass; the only warning is [[known-issues#^no-plugin-icon]].
 

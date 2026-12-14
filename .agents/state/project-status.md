@@ -3,7 +3,7 @@ name: Project Status
 description: Current state of the repository, including implemented capabilities, build and test health, and maturity, as last verified.
 tags:
   - agents/state
-updated: 2026-12-04
+updated: 2026-12-14
 ---
 
 # Project Status
@@ -15,7 +15,7 @@ updated: 2026-12-04
 
 - Skill `security-best-practices`: complete, with a Reference Routing table over ten guides, see [[security-skill]]
 - Plugin and marketplace manifests: complete, see [[plugin-layout]]
-- Validation script `scripts/validate.sh`: complete, see [[validate-plugin]]
+- Validation script `scripts/validate.sh`: complete, see [Validate the Plugin](../skills/validate-plugin/SKILL.md)
 
 ## Build and Test Health
 
@@ -31,4 +31,4 @@ updated: 2026-12-04
 
 ## Last Change
 
-- [[2026-12-04-skill-repo-conversion|2026-12-04 Skill Repository Conversion]]
+- [[2026-12-14-repository-skill-folders|Move Repository Skills to Skill Folders]]

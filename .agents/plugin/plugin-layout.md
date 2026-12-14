@@ -6,7 +6,7 @@ tags:
   - area/plugin
 related:
   - "[[security-skill]]"
-  - "[[validate-plugin]]"
+  - "[Validate the Plugin](../skills/validate-plugin/SKILL.md)"
 source-paths:
   - .claude-plugin/
   - skills/
@@ -41,7 +41,7 @@ The repository is a Claude Code plugin named `lxagents-security` that is also it
 - Do not reintroduce a server, a build tool, or build output: no `src/`, `Cargo.toml`, `package.json`, `Dockerfile`, or `target/`. The conversion that removed them is [[0005-skill-plugin-replaces-server]].
 - Keep `name` in both manifests equal to `lxagents-security`.
 - Keep `/.agents/plans/` ignored in `.gitignore`; working plans are never committed.
-- Change `version` only with the owner's approval; see [[cut-release]].
+- Change `version` only with the owner's approval; see [Cut a Release](../skills/cut-release/SKILL.md).
 
 ## Related
 
