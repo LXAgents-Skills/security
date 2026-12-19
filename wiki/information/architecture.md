@@ -6,7 +6,8 @@ plugin.
 ```
 .claude-plugin/plugin.json        the plugin: name lxagents-security, version, description
 .claude-plugin/marketplace.json   the marketplace: one entry, source "./"
-skills/security-best-practices/   the one skill
+skills/security-best-practices/   the security skill
+skills/auto/                      index of every skill, printed at session start
   SKILL.md                        frontmatter (name, description), workflow, routing table
   references/*.md                 one guide per language and framework
   LICENSE.txt                     Apache-2.0 for the guides
