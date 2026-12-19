@@ -24,8 +24,10 @@ This repository is `LXAgents-Skills/security`. Its product is the `security-best
 | Path | Purpose |
 |------|---------|
 | `skills/security-best-practices/` | The skill: `SKILL.md`, ten guides in `references/`, upstream `LICENSE.txt` (Apache-2.0) |
+| `skills/auto/` | Index of every skill: title, id, description, trigger, untrigger; printed at session start |
+| `hooks/hooks.json` | SessionStart hook printing `skills/auto/SKILL.md` |
 | `.claude-plugin/` | `plugin.json` (identity and version) and `marketplace.json` |
-| `scripts/validate.sh` | Validates manifests, skills, and agent docs |
+| `scripts/validate.sh` | Validates manifests, skills, `skills/auto`, and agent docs |
 | `wiki/` | Human docs; release notes in `wiki/logs/{Major}/{Minor}/{Patch}/` |
 | `README.md`, `LICENSE` | Human overview and the repository's MIT licence |
 
